@@ -1,5 +1,5 @@
 {
-  "nazwa": "Doradca spędzania wolnego czasu",
+  "nazwa": "Co zrobić w wolnym czasie? — doradca spędzania wolnego czasu",
   "cel": "zajecie",
   "atrybuty": {
     "pogoda": {"typ": "wybor", "pytanie": "Jaka jest pogoda?", "wartosci": ["ładna", "brzydka"]},

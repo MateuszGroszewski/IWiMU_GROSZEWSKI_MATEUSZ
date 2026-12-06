@@ -1,4 +1,4 @@
-"""Silnik wnioskujący — do uzupełnienia na spotkaniu 2. Miejsca do uzupełnienia oznaczono TODO."""
+"""Silnik wnioskujący (spotkanie 2) z modułem wyjaśnień „jak?”, „dlaczego?”, „co to?” (spotkanie 3)."""
 import json
 import operator
 from pathlib import Path
@@ -87,13 +87,50 @@ def wnioskuj_wstecz(baza, cel, fakty, zapytaj, slad=None, powod=None):
     return None
 
 
+# ---------- Moduł wyjaśnień (spotkanie 3) ----------
+
+def opisz_regule(regula):
+    warunki = " ORAZ ".join(f"{a} {op} {w!r}" for a, op, w in regula["jesli"])
+    atrybut, wartosc = regula["to"]
+    return f"{regula['id']}: JEŚLI {warunki} TO {atrybut} = {wartosc!r}"
+
+
+def wyjasnij_jak(baza, slad):
+    """„Jak doszedłeś do wniosku?” — reguły ze śladu po kolei, każda z metaforą."""
+    po_id = {r["id"]: r for r in baza["reguly"]}
+    kroki = []
+    for nr, id_reguly in enumerate(slad, start=1):
+        regula = po_id[id_reguly]
+        krok = f"{nr}. {opisz_regule(regula)}"
+        if regula.get("metafora"):
+            krok += f"\n   → {regula['metafora']}"
+        kroki.append(krok)
+    return kroki
+
+
+def coto(baza, slad):
+    """„Co to jest?” — pole coto ostatniej reguły śladu, która je ma."""
+    po_id = {r["id"]: r for r in baza["reguly"]}
+    for id_reguly in reversed(slad):
+        if po_id[id_reguly].get("coto"):
+            return po_id[id_reguly]["coto"]
+    return None
+
+
 def zapytaj_konsola(baza):
-    """Pytanie w konsoli. Sprawdza odpowiedź, bo literówka („Tak”, „popoludnie”) dałaby ciche None."""
+    """Pytanie w konsoli. Sprawdza odpowiedź, bo literówka („Tak”, „popoludnie”) dałaby ciche None.
+    Odpowiedź „?” to pytanie „dlaczego o to pytasz?”: system pokazuje regułę, która potrzebuje tej danej."""
     def zapytaj(atrybut, powod):
         opis = baza["atrybuty"].get(atrybut, {})
         podpowiedz = f" ({'/'.join(opis['wartosci'])})" if "wartosci" in opis else ""
         while True:
-            odp = input(f"{opis.get('pytanie', atrybut)}{podpowiedz} ").strip()
+            odp = input(f"{opis.get('pytanie', atrybut)}{podpowiedz} (? = dlaczego pytam) ").strip()
+            if odp == "?":
+                if powod:
+                    print(f"   Pytam, bo sprawdzam regułę: {opisz_regule(powod)}")
+                else:
+                    print(f"   Pytam, bo '{atrybut}' jest celem konsultacji.")
+                continue
             if opis.get("typ") == "liczba":
                 try:
                     return float(odp.replace(",", "."))
@@ -118,8 +155,18 @@ if __name__ == "__main__":
     print("=== Wnioskowanie w przód ===")
     fakty, slad = wnioskuj_w_przod(baza, FAKTY)
     print("Wynik:", fakty.get(cel), "| reguły:", " -> ".join(slad))
+    print("\nJak doszedłem do wniosku?")
+    print("\n".join(wyjasnij_jak(baza, slad)))
+    print("Co to jest?", coto(baza, slad))
 
     print("\n=== Wnioskowanie wstecz ===")
     slad = []
-    print("Polecam:", wnioskuj_wstecz(baza, cel, {}, zapytaj_konsola(baza), slad))
-    print("Reguły:", " -> ".join(slad))
+    wynik = wnioskuj_wstecz(baza, cel, {}, zapytaj_konsola(baza), slad)
+    if wynik is None:
+        print("Brak rekomendacji: żadna reguła nie pasuje do podanych danych.")
+    else:
+        print("Polecam:", wynik)
+        print("\nJak doszedłem do wniosku?")
+        print("\n".join(wyjasnij_jak(baza, slad)))
+        print("Co to jest?", coto(baza, slad))
+    print("Ślad:", " -> ".join(slad))
