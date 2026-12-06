@@ -1,0 +1,74 @@
+{
+  "baza": "wiedza/moja_dziedzina.json",
+  "seed": 42,
+  "n_losowan": 1000,
+  "n_wierszy": 879,
+  "n_luk": 121,
+  "n_unikalnych_wejsc": 552,
+  "szum": 0.0,
+  "reguly_probkowania": {
+    "symboliczne": "równomiernie z listy wartości",
+    "krok_liczb": {
+      "wolny_czas": 0.1
+    },
+    "mieszanka": {
+      "wolny_czas": [
+        {
+          "zakres": [
+            0,
+            1.9
+          ],
+          "udzial": 0.5
+        },
+        {
+          "zakres": [
+            2,
+            24
+          ],
+          "udzial": 0.5
+        }
+      ]
+    }
+  },
+  "cechy_X": [
+    "pogoda",
+    "wolny_czas",
+    "towarzystwo",
+    "energia"
+  ],
+  "cechy_symboliczne": [
+    "pogoda",
+    "towarzystwo",
+    "energia"
+  ],
+  "cechy_liczbowe": [
+    "wolny_czas"
+  ],
+  "etykieta": "zajecie",
+  "etykieta_czysta": "zajecie",
+  "kolumny_techniczne": [
+    "sample_id",
+    "regula_decyzji",
+    "label_source"
+  ],
+  "liczebnosci_klas": {
+    "siłownia": 78,
+    "wycieczka rowerowa": 72,
+    "wyjazd za miasto": 69,
+    "długi spacer": 68,
+    "serial": 61,
+    "kino": 60,
+    "kręgle": 55,
+    "planszówki": 54,
+    "gry na konsoli": 52,
+    "książka": 50,
+    "trening w domu": 50,
+    "kawa na mieście": 45,
+    "gra w koszykówkę": 45,
+    "krótki spacer": 40,
+    "bieganie": 38,
+    "mecz ze znajomymi": 22,
+    "piknik w parku": 20
+  },
+  "klasy_bez_przykladow": []
+}

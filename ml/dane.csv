@@ -1,0 +1,880 @@
+sample_id,pogoda,wolny_czas,towarzystwo,energia,zajecie,regula_decyzji,label_source
+0,ładna,1.5,sam,mało,krótki spacer,R13,rule_engine
+1,ładna,1.3,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+2,brzydka,18.8,ze znajomymi,dużo,kręgle,R18,rule_engine
+3,brzydka,0.9,sam,mało,książka,R21,rule_engine
+4,brzydka,16.2,ze znajomymi,dużo,kręgle,R18,rule_engine
+5,ładna,7.0,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+6,brzydka,20.2,sam,mało,serial,R17,rule_engine
+7,brzydka,9.8,sam,mało,serial,R17,rule_engine
+8,brzydka,1.5,sam,dużo,trening w domu,R20,rule_engine
+10,brzydka,18.4,sam,dużo,siłownia,R16,rule_engine
+11,brzydka,0.7,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+13,brzydka,1.3,sam,mało,książka,R21,rule_engine
+14,brzydka,1.4,ze znajomymi,mało,planszówki,R23,rule_engine
+15,ładna,1.6,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+16,ładna,1.3,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+17,brzydka,2.1,ze znajomymi,mało,kino,R19,rule_engine
+18,ładna,17.5,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+19,brzydka,1.1,sam,dużo,trening w domu,R20,rule_engine
+20,ładna,1.3,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+21,ładna,18.9,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+22,ładna,1.1,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+23,ładna,0.8,sam,dużo,bieganie,R12,rule_engine
+24,brzydka,1.7,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+25,brzydka,0.5,sam,mało,książka,R21,rule_engine
+26,ładna,14.3,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+27,ładna,10.9,sam,dużo,wycieczka rowerowa,R8,rule_engine
+29,brzydka,0.9,ze znajomymi,mało,planszówki,R23,rule_engine
+30,brzydka,5.3,sam,dużo,siłownia,R16,rule_engine
+31,ładna,0.7,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+32,brzydka,0.7,sam,dużo,trening w domu,R20,rule_engine
+33,ładna,23.2,sam,mało,długi spacer,R9,rule_engine
+34,ładna,7.8,sam,mało,długi spacer,R9,rule_engine
+35,ładna,1.4,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+36,ładna,4.1,sam,dużo,wycieczka rowerowa,R8,rule_engine
+38,brzydka,5.9,sam,mało,serial,R17,rule_engine
+39,ładna,1.4,sam,mało,krótki spacer,R13,rule_engine
+40,ładna,14.9,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+41,brzydka,0.8,sam,dużo,trening w domu,R20,rule_engine
+42,ładna,0.6,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+43,ładna,1.1,sam,mało,krótki spacer,R13,rule_engine
+44,brzydka,1.1,ze znajomymi,mało,planszówki,R23,rule_engine
+45,ładna,2.5,sam,dużo,wycieczka rowerowa,R8,rule_engine
+46,ładna,1.5,sam,dużo,bieganie,R12,rule_engine
+47,brzydka,12.8,sam,mało,serial,R17,rule_engine
+48,brzydka,0.9,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+49,brzydka,1.0,sam,dużo,trening w domu,R20,rule_engine
+50,ładna,20.2,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+51,ładna,1.1,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+52,ładna,8.2,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+53,brzydka,1.5,ze znajomymi,mało,planszówki,R23,rule_engine
+55,brzydka,10.1,sam,mało,serial,R17,rule_engine
+56,brzydka,9.0,ze znajomymi,dużo,kręgle,R18,rule_engine
+57,brzydka,1.0,ze znajomymi,mało,planszówki,R23,rule_engine
+59,brzydka,23.9,sam,mało,serial,R17,rule_engine
+60,brzydka,21.6,sam,mało,serial,R17,rule_engine
+61,ładna,8.9,sam,mało,długi spacer,R9,rule_engine
+62,ładna,0.7,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+63,ładna,7.8,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+64,ładna,4.7,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+65,brzydka,5.9,ze znajomymi,mało,kino,R19,rule_engine
+67,ładna,23.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+69,ładna,1.3,sam,mało,krótki spacer,R13,rule_engine
+70,brzydka,17.3,sam,dużo,siłownia,R16,rule_engine
+71,brzydka,19.7,sam,mało,serial,R17,rule_engine
+73,ładna,0.7,sam,dużo,bieganie,R12,rule_engine
+74,brzydka,16.6,ze znajomymi,dużo,kręgle,R18,rule_engine
+75,brzydka,1.8,ze znajomymi,mało,planszówki,R23,rule_engine
+76,ładna,1.2,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+77,brzydka,11.2,sam,mało,serial,R17,rule_engine
+78,ładna,22.6,sam,dużo,wycieczka rowerowa,R8,rule_engine
+79,brzydka,1.5,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+80,ładna,20.3,sam,dużo,wycieczka rowerowa,R8,rule_engine
+81,ładna,13.7,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+82,brzydka,1.2,sam,dużo,trening w domu,R20,rule_engine
+83,brzydka,11.4,ze znajomymi,mało,kino,R19,rule_engine
+84,ładna,0.9,sam,dużo,bieganie,R12,rule_engine
+85,brzydka,18.4,ze znajomymi,dużo,kręgle,R18,rule_engine
+86,brzydka,3.4,sam,dużo,siłownia,R16,rule_engine
+87,ładna,1.6,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+88,brzydka,1.8,sam,dużo,trening w domu,R20,rule_engine
+91,ładna,15.0,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+92,brzydka,9.0,ze znajomymi,mało,kino,R19,rule_engine
+93,brzydka,1.7,sam,dużo,trening w domu,R20,rule_engine
+95,brzydka,0.8,sam,dużo,trening w domu,R20,rule_engine
+96,brzydka,1.0,sam,mało,książka,R21,rule_engine
+97,ładna,3.1,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+98,brzydka,20.6,sam,mało,serial,R17,rule_engine
+99,ładna,19.7,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+100,brzydka,1.5,ze znajomymi,mało,planszówki,R23,rule_engine
+101,ładna,13.3,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+102,brzydka,10.5,sam,dużo,siłownia,R16,rule_engine
+105,brzydka,0.6,sam,mało,książka,R21,rule_engine
+106,ładna,8.5,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+107,brzydka,0.9,sam,mało,książka,R21,rule_engine
+108,brzydka,20.7,sam,mało,serial,R17,rule_engine
+109,brzydka,13.7,sam,dużo,siłownia,R16,rule_engine
+110,ładna,1.4,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+111,brzydka,1.7,ze znajomymi,mało,planszówki,R23,rule_engine
+112,brzydka,4.1,ze znajomymi,dużo,kręgle,R18,rule_engine
+113,brzydka,1.8,ze znajomymi,mało,planszówki,R23,rule_engine
+114,ładna,19.6,sam,mało,długi spacer,R9,rule_engine
+115,brzydka,19.5,sam,dużo,siłownia,R16,rule_engine
+116,brzydka,1.1,ze znajomymi,mało,planszówki,R23,rule_engine
+117,ładna,5.7,sam,mało,długi spacer,R9,rule_engine
+118,ładna,12.2,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+119,brzydka,1.5,sam,mało,książka,R21,rule_engine
+120,ładna,1.8,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+121,brzydka,3.9,ze znajomymi,dużo,kręgle,R18,rule_engine
+122,brzydka,19.1,ze znajomymi,dużo,kręgle,R18,rule_engine
+123,brzydka,21.8,ze znajomymi,dużo,kręgle,R18,rule_engine
+124,brzydka,0.7,sam,dużo,trening w domu,R20,rule_engine
+125,brzydka,5.2,ze znajomymi,dużo,kręgle,R18,rule_engine
+126,brzydka,10.4,sam,mało,serial,R17,rule_engine
+127,brzydka,22.6,ze znajomymi,dużo,kręgle,R18,rule_engine
+128,ładna,10.3,sam,mało,długi spacer,R9,rule_engine
+129,brzydka,1.9,sam,mało,książka,R21,rule_engine
+130,brzydka,1.2,sam,mało,książka,R21,rule_engine
+131,ładna,1.3,sam,dużo,bieganie,R12,rule_engine
+132,brzydka,1.6,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+133,ładna,0.8,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+134,brzydka,1.5,sam,mało,książka,R21,rule_engine
+135,ładna,1.7,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+136,ładna,4.3,sam,mało,długi spacer,R9,rule_engine
+137,ładna,1.3,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+139,brzydka,1.5,sam,mało,książka,R21,rule_engine
+140,ładna,1.3,sam,dużo,bieganie,R12,rule_engine
+141,ładna,3.1,ze znajomymi,mało,piknik w parku,R11,rule_engine
+142,brzydka,7.2,sam,dużo,siłownia,R16,rule_engine
+143,brzydka,19.7,sam,mało,serial,R17,rule_engine
+144,brzydka,17.4,sam,dużo,siłownia,R16,rule_engine
+146,brzydka,18.4,sam,mało,serial,R17,rule_engine
+147,ładna,5.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+148,ładna,7.9,ze znajomymi,mało,piknik w parku,R11,rule_engine
+149,brzydka,1.2,sam,mało,książka,R21,rule_engine
+150,ładna,2.9,sam,mało,długi spacer,R9,rule_engine
+152,ładna,1.9,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+153,ładna,16.0,sam,dużo,wycieczka rowerowa,R8,rule_engine
+154,ładna,1.8,sam,mało,krótki spacer,R13,rule_engine
+155,brzydka,17.4,sam,mało,serial,R17,rule_engine
+156,ładna,5.2,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+157,brzydka,0.9,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+158,brzydka,0.5,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+159,brzydka,15.5,ze znajomymi,dużo,kręgle,R18,rule_engine
+160,ładna,0.8,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+161,brzydka,0.6,sam,dużo,trening w domu,R20,rule_engine
+162,ładna,0.9,sam,mało,krótki spacer,R13,rule_engine
+163,ładna,14.5,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+164,brzydka,1.3,sam,mało,książka,R21,rule_engine
+165,ładna,1.0,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+166,brzydka,9.9,ze znajomymi,mało,kino,R19,rule_engine
+167,brzydka,21.5,ze znajomymi,mało,kino,R19,rule_engine
+168,brzydka,13.4,sam,dużo,siłownia,R16,rule_engine
+169,brzydka,1.6,sam,dużo,trening w domu,R20,rule_engine
+170,ładna,3.5,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+171,ładna,0.5,sam,dużo,bieganie,R12,rule_engine
+172,brzydka,8.9,ze znajomymi,dużo,kręgle,R18,rule_engine
+173,ładna,20.2,sam,dużo,wycieczka rowerowa,R8,rule_engine
+174,brzydka,5.3,ze znajomymi,dużo,kręgle,R18,rule_engine
+175,brzydka,10.0,sam,mało,serial,R17,rule_engine
+176,ładna,1.5,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+177,ładna,1.4,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+180,brzydka,23.8,sam,mało,serial,R17,rule_engine
+181,brzydka,1.9,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+182,brzydka,0.7,ze znajomymi,mało,planszówki,R23,rule_engine
+183,ładna,0.8,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+184,ładna,5.9,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+186,brzydka,1.1,sam,dużo,trening w domu,R20,rule_engine
+187,ładna,7.3,ze znajomymi,mało,piknik w parku,R11,rule_engine
+188,brzydka,16.3,ze znajomymi,mało,kino,R19,rule_engine
+190,brzydka,9.4,sam,dużo,siłownia,R16,rule_engine
+191,brzydka,18.9,sam,mało,serial,R17,rule_engine
+192,ładna,22.1,sam,mało,długi spacer,R9,rule_engine
+193,ładna,0.6,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+195,brzydka,1.2,sam,dużo,trening w domu,R20,rule_engine
+197,brzydka,0.8,sam,mało,książka,R21,rule_engine
+199,brzydka,16.0,ze znajomymi,mało,kino,R19,rule_engine
+200,brzydka,12.5,ze znajomymi,mało,kino,R19,rule_engine
+201,brzydka,17.9,ze znajomymi,mało,kino,R19,rule_engine
+202,ładna,1.7,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+203,brzydka,11.7,ze znajomymi,mało,kino,R19,rule_engine
+204,ładna,23.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+205,brzydka,18.2,ze znajomymi,dużo,kręgle,R18,rule_engine
+207,brzydka,12.8,ze znajomymi,dużo,kręgle,R18,rule_engine
+208,ładna,1.9,sam,mało,krótki spacer,R13,rule_engine
+209,brzydka,3.8,ze znajomymi,mało,kino,R19,rule_engine
+210,ładna,22.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+211,ładna,0.7,sam,dużo,bieganie,R12,rule_engine
+212,brzydka,16.9,ze znajomymi,mało,kino,R19,rule_engine
+213,ładna,21.1,sam,mało,długi spacer,R9,rule_engine
+215,ładna,1.7,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+216,ładna,1.3,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+217,brzydka,21.7,sam,dużo,siłownia,R16,rule_engine
+218,ładna,1.7,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+219,brzydka,8.6,sam,dużo,siłownia,R16,rule_engine
+220,ładna,8.0,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+222,ładna,19.8,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+223,brzydka,0.8,sam,mało,książka,R21,rule_engine
+224,ładna,24.0,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+225,ładna,10.6,sam,dużo,wycieczka rowerowa,R8,rule_engine
+228,brzydka,1.2,sam,dużo,trening w domu,R20,rule_engine
+229,brzydka,23.1,ze znajomymi,mało,kino,R19,rule_engine
+230,brzydka,8.2,sam,dużo,siłownia,R16,rule_engine
+231,brzydka,9.1,sam,mało,serial,R17,rule_engine
+232,brzydka,18.4,ze znajomymi,mało,kino,R19,rule_engine
+233,ładna,0.5,sam,dużo,bieganie,R12,rule_engine
+234,ładna,5.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+235,ładna,14.4,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+236,brzydka,0.8,ze znajomymi,mało,planszówki,R23,rule_engine
+237,brzydka,16.9,ze znajomymi,mało,kino,R19,rule_engine
+238,ładna,1.5,sam,mało,krótki spacer,R13,rule_engine
+239,ładna,4.2,sam,mało,długi spacer,R9,rule_engine
+240,brzydka,1.0,sam,dużo,trening w domu,R20,rule_engine
+241,brzydka,1.9,sam,dużo,trening w domu,R20,rule_engine
+243,ładna,1.0,sam,dużo,bieganie,R12,rule_engine
+245,brzydka,1.3,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+246,ładna,0.7,sam,dużo,bieganie,R12,rule_engine
+247,ładna,4.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+248,ładna,1.0,sam,dużo,bieganie,R12,rule_engine
+249,ładna,11.5,sam,mało,długi spacer,R9,rule_engine
+250,brzydka,0.5,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+251,brzydka,12.6,sam,dużo,siłownia,R16,rule_engine
+252,brzydka,9.3,sam,dużo,siłownia,R16,rule_engine
+253,ładna,12.1,sam,dużo,wycieczka rowerowa,R8,rule_engine
+256,ładna,4.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+257,ładna,14.5,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+258,ładna,2.1,ze znajomymi,mało,piknik w parku,R11,rule_engine
+259,ładna,5.5,ze znajomymi,mało,piknik w parku,R11,rule_engine
+260,ładna,7.6,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+261,brzydka,15.3,sam,dużo,siłownia,R16,rule_engine
+262,brzydka,1.6,ze znajomymi,mało,planszówki,R23,rule_engine
+263,ładna,1.2,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+264,brzydka,0.6,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+265,brzydka,0.6,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+266,brzydka,18.0,sam,mało,serial,R17,rule_engine
+267,brzydka,9.0,sam,mało,serial,R17,rule_engine
+269,ładna,5.8,sam,mało,długi spacer,R9,rule_engine
+271,brzydka,1.1,ze znajomymi,mało,planszówki,R23,rule_engine
+272,ładna,21.4,sam,mało,długi spacer,R9,rule_engine
+273,ładna,0.5,sam,mało,krótki spacer,R13,rule_engine
+274,ładna,8.5,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+275,ładna,2.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+276,brzydka,1.7,ze znajomymi,mało,planszówki,R23,rule_engine
+277,ładna,1.1,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+278,brzydka,18.0,sam,mało,serial,R17,rule_engine
+279,brzydka,1.9,ze znajomymi,mało,planszówki,R23,rule_engine
+280,brzydka,2.2,sam,mało,serial,R17,rule_engine
+281,ładna,0.8,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+282,brzydka,10.7,sam,dużo,siłownia,R16,rule_engine
+283,ładna,1.9,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+284,brzydka,20.9,sam,dużo,siłownia,R16,rule_engine
+285,ładna,12.3,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+286,brzydka,10.3,sam,mało,serial,R17,rule_engine
+287,brzydka,18.1,ze znajomymi,mało,kino,R19,rule_engine
+288,ładna,4.3,ze znajomymi,mało,piknik w parku,R11,rule_engine
+289,brzydka,1.5,sam,dużo,trening w domu,R20,rule_engine
+290,ładna,1.4,sam,mało,krótki spacer,R13,rule_engine
+291,brzydka,10.3,ze znajomymi,mało,kino,R19,rule_engine
+292,brzydka,0.7,sam,mało,książka,R21,rule_engine
+293,brzydka,1.1,sam,mało,książka,R21,rule_engine
+294,brzydka,1.8,sam,dużo,trening w domu,R20,rule_engine
+295,ładna,0.7,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+296,ładna,5.5,sam,dużo,wycieczka rowerowa,R8,rule_engine
+297,ładna,1.9,sam,dużo,bieganie,R12,rule_engine
+298,ładna,18.6,sam,dużo,wycieczka rowerowa,R8,rule_engine
+300,ładna,0.9,sam,dużo,bieganie,R12,rule_engine
+301,ładna,12.6,sam,mało,długi spacer,R9,rule_engine
+302,brzydka,0.9,sam,dużo,trening w domu,R20,rule_engine
+303,ładna,8.5,sam,mało,długi spacer,R9,rule_engine
+304,brzydka,21.9,ze znajomymi,mało,kino,R19,rule_engine
+305,ładna,1.9,sam,dużo,bieganie,R12,rule_engine
+306,brzydka,8.7,sam,dużo,siłownia,R16,rule_engine
+307,brzydka,20.6,sam,mało,serial,R17,rule_engine
+309,ładna,20.8,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+310,brzydka,0.5,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+311,ładna,18.7,sam,dużo,wycieczka rowerowa,R8,rule_engine
+312,brzydka,1.8,sam,mało,książka,R21,rule_engine
+315,ładna,7.4,sam,mało,długi spacer,R9,rule_engine
+316,brzydka,1.7,ze znajomymi,mało,planszówki,R23,rule_engine
+318,ładna,22.7,sam,mało,długi spacer,R9,rule_engine
+319,ładna,1.0,sam,mało,krótki spacer,R13,rule_engine
+320,ładna,1.0,sam,dużo,bieganie,R12,rule_engine
+321,ładna,4.7,sam,dużo,wycieczka rowerowa,R8,rule_engine
+322,brzydka,1.9,sam,mało,książka,R21,rule_engine
+324,ładna,4.6,sam,dużo,wycieczka rowerowa,R8,rule_engine
+325,brzydka,1.2,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+326,brzydka,1.0,ze znajomymi,mało,planszówki,R23,rule_engine
+327,ładna,20.0,sam,dużo,wycieczka rowerowa,R8,rule_engine
+328,brzydka,5.3,ze znajomymi,dużo,kręgle,R18,rule_engine
+330,brzydka,15.7,ze znajomymi,mało,kino,R19,rule_engine
+331,brzydka,6.6,ze znajomymi,dużo,kręgle,R18,rule_engine
+332,ładna,1.2,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+333,ładna,0.5,sam,dużo,bieganie,R12,rule_engine
+335,ładna,10.6,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+336,ładna,1.4,sam,mało,krótki spacer,R13,rule_engine
+337,brzydka,1.1,ze znajomymi,mało,planszówki,R23,rule_engine
+338,brzydka,0.6,sam,mało,książka,R21,rule_engine
+339,brzydka,1.6,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+340,ładna,21.7,sam,mało,długi spacer,R9,rule_engine
+341,ładna,13.7,sam,dużo,wycieczka rowerowa,R8,rule_engine
+342,ładna,1.8,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+343,ładna,10.9,sam,mało,długi spacer,R9,rule_engine
+344,brzydka,13.2,sam,dużo,siłownia,R16,rule_engine
+345,ładna,1.2,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+346,ładna,0.8,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+347,ładna,16.7,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+349,ładna,19.1,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+350,brzydka,1.3,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+352,brzydka,1.8,ze znajomymi,mało,planszówki,R23,rule_engine
+353,brzydka,17.5,ze znajomymi,mało,kino,R19,rule_engine
+354,brzydka,7.6,sam,dużo,siłownia,R16,rule_engine
+355,brzydka,1.9,sam,mało,książka,R21,rule_engine
+357,brzydka,1.2,sam,mało,książka,R21,rule_engine
+358,brzydka,1.7,ze znajomymi,mało,planszówki,R23,rule_engine
+359,brzydka,12.8,ze znajomymi,dużo,kręgle,R18,rule_engine
+360,brzydka,7.3,ze znajomymi,mało,kino,R19,rule_engine
+361,ładna,20.6,sam,mało,długi spacer,R9,rule_engine
+362,brzydka,18.8,sam,dużo,siłownia,R16,rule_engine
+363,brzydka,0.9,ze znajomymi,mało,planszówki,R23,rule_engine
+364,brzydka,0.5,sam,mało,książka,R21,rule_engine
+365,ładna,0.8,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+366,ładna,1.7,sam,dużo,bieganie,R12,rule_engine
+367,ładna,9.4,sam,mało,długi spacer,R9,rule_engine
+368,ładna,5.0,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+369,ładna,10.6,sam,dużo,wycieczka rowerowa,R8,rule_engine
+371,brzydka,22.6,ze znajomymi,dużo,kręgle,R18,rule_engine
+372,brzydka,5.0,sam,dużo,siłownia,R16,rule_engine
+373,ładna,21.5,sam,dużo,wycieczka rowerowa,R8,rule_engine
+374,brzydka,1.6,sam,dużo,trening w domu,R20,rule_engine
+375,brzydka,14.2,sam,mało,serial,R17,rule_engine
+376,brzydka,16.4,sam,mało,serial,R17,rule_engine
+377,ładna,1.0,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+378,ładna,1.9,sam,dużo,bieganie,R12,rule_engine
+379,ładna,0.8,sam,mało,krótki spacer,R13,rule_engine
+380,brzydka,9.8,ze znajomymi,mało,kino,R19,rule_engine
+381,brzydka,1.6,sam,dużo,trening w domu,R20,rule_engine
+382,ładna,18.5,sam,dużo,wycieczka rowerowa,R8,rule_engine
+383,ładna,1.7,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+386,ładna,11.6,sam,dużo,wycieczka rowerowa,R8,rule_engine
+387,ładna,16.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+388,ładna,5.2,sam,mało,długi spacer,R9,rule_engine
+389,brzydka,13.9,sam,dużo,siłownia,R16,rule_engine
+390,ładna,10.7,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+391,ładna,18.6,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+392,brzydka,0.9,sam,dużo,trening w domu,R20,rule_engine
+393,brzydka,6.6,ze znajomymi,dużo,kręgle,R18,rule_engine
+395,ładna,1.6,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+396,brzydka,5.0,sam,dużo,siłownia,R16,rule_engine
+397,brzydka,10.6,ze znajomymi,mało,kino,R19,rule_engine
+398,brzydka,1.7,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+399,ładna,1.3,sam,mało,krótki spacer,R13,rule_engine
+400,ładna,14.5,sam,mało,długi spacer,R9,rule_engine
+401,ładna,1.4,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+402,brzydka,1.2,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+403,ładna,11.2,sam,mało,długi spacer,R9,rule_engine
+404,ładna,1.1,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+405,ładna,1.0,sam,mało,krótki spacer,R13,rule_engine
+406,brzydka,1.3,sam,dużo,trening w domu,R20,rule_engine
+407,ładna,6.6,ze znajomymi,mało,piknik w parku,R11,rule_engine
+408,brzydka,5.8,sam,dużo,siłownia,R16,rule_engine
+409,brzydka,12.5,sam,dużo,siłownia,R16,rule_engine
+410,ładna,6.7,sam,dużo,wycieczka rowerowa,R8,rule_engine
+411,ładna,1.3,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+413,ładna,4.9,sam,dużo,wycieczka rowerowa,R8,rule_engine
+414,ładna,0.7,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+415,ładna,7.8,sam,dużo,wycieczka rowerowa,R8,rule_engine
+416,brzydka,21.6,ze znajomymi,dużo,kręgle,R18,rule_engine
+418,ładna,4.6,ze znajomymi,mało,piknik w parku,R11,rule_engine
+419,ładna,20.1,sam,mało,długi spacer,R9,rule_engine
+421,ładna,22.9,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+422,brzydka,5.7,sam,dużo,siłownia,R16,rule_engine
+423,brzydka,12.9,ze znajomymi,dużo,kręgle,R18,rule_engine
+424,brzydka,10.7,sam,dużo,siłownia,R16,rule_engine
+425,brzydka,0.6,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+426,brzydka,21.1,ze znajomymi,dużo,kręgle,R18,rule_engine
+427,brzydka,0.8,ze znajomymi,mało,planszówki,R23,rule_engine
+428,ładna,22.4,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+429,brzydka,0.6,ze znajomymi,mało,planszówki,R23,rule_engine
+430,ładna,12.2,sam,mało,długi spacer,R9,rule_engine
+431,ładna,0.6,sam,dużo,bieganie,R12,rule_engine
+433,brzydka,0.7,ze znajomymi,mało,planszówki,R23,rule_engine
+434,brzydka,1.5,ze znajomymi,mało,planszówki,R23,rule_engine
+435,brzydka,22.4,sam,mało,serial,R17,rule_engine
+436,brzydka,3.1,ze znajomymi,dużo,kręgle,R18,rule_engine
+437,ładna,22.4,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+438,brzydka,2.8,ze znajomymi,mało,kino,R19,rule_engine
+439,ładna,2.5,sam,mało,długi spacer,R9,rule_engine
+440,ładna,0.9,sam,dużo,bieganie,R12,rule_engine
+441,brzydka,1.5,ze znajomymi,mało,planszówki,R23,rule_engine
+442,brzydka,10.2,sam,dużo,siłownia,R16,rule_engine
+443,brzydka,5.5,sam,dużo,siłownia,R16,rule_engine
+444,ładna,13.8,sam,mało,długi spacer,R9,rule_engine
+445,brzydka,1.7,ze znajomymi,mało,planszówki,R23,rule_engine
+446,brzydka,1.7,sam,dużo,trening w domu,R20,rule_engine
+447,ładna,1.6,sam,mało,krótki spacer,R13,rule_engine
+448,brzydka,23.7,ze znajomymi,dużo,kręgle,R18,rule_engine
+449,brzydka,0.7,sam,dużo,trening w domu,R20,rule_engine
+450,brzydka,19.5,sam,dużo,siłownia,R16,rule_engine
+451,brzydka,8.7,sam,dużo,siłownia,R16,rule_engine
+452,brzydka,1.0,sam,mało,książka,R21,rule_engine
+453,brzydka,5.6,sam,dużo,siłownia,R16,rule_engine
+454,brzydka,1.2,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+455,brzydka,1.0,sam,dużo,trening w domu,R20,rule_engine
+457,brzydka,1.8,sam,mało,książka,R21,rule_engine
+458,ładna,1.9,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+459,brzydka,21.2,sam,dużo,siłownia,R16,rule_engine
+460,ładna,0.8,sam,mało,krótki spacer,R13,rule_engine
+461,ładna,23.9,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+462,ładna,1.4,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+463,ładna,2.9,ze znajomymi,mało,piknik w parku,R11,rule_engine
+465,brzydka,5.4,sam,mało,serial,R17,rule_engine
+466,brzydka,1.1,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+467,brzydka,3.3,sam,dużo,siłownia,R16,rule_engine
+469,ładna,4.0,sam,mało,długi spacer,R9,rule_engine
+470,brzydka,20.3,ze znajomymi,mało,kino,R19,rule_engine
+471,ładna,1.8,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+472,ładna,14.0,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+473,ładna,23.4,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+474,ładna,0.9,sam,dużo,bieganie,R12,rule_engine
+475,ładna,0.7,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+476,brzydka,1.5,sam,mało,książka,R21,rule_engine
+477,brzydka,1.2,sam,dużo,trening w domu,R20,rule_engine
+478,brzydka,6.5,ze znajomymi,dużo,kręgle,R18,rule_engine
+479,ładna,13.3,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+482,ładna,22.1,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+483,brzydka,6.4,ze znajomymi,mało,kino,R19,rule_engine
+484,brzydka,21.0,sam,dużo,siłownia,R16,rule_engine
+486,brzydka,1.8,sam,mało,książka,R21,rule_engine
+487,ładna,1.0,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+488,ładna,16.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+489,brzydka,7.0,ze znajomymi,dużo,kręgle,R18,rule_engine
+490,brzydka,1.8,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+491,brzydka,12.9,sam,mało,serial,R17,rule_engine
+492,brzydka,11.6,sam,dużo,siłownia,R16,rule_engine
+493,brzydka,0.9,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+494,brzydka,1.1,ze znajomymi,mało,planszówki,R23,rule_engine
+495,brzydka,3.1,sam,dużo,siłownia,R16,rule_engine
+496,ładna,1.7,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+497,brzydka,20.1,ze znajomymi,mało,kino,R19,rule_engine
+498,brzydka,11.4,sam,mało,serial,R17,rule_engine
+499,brzydka,1.2,sam,mało,książka,R21,rule_engine
+500,brzydka,16.8,ze znajomymi,dużo,kręgle,R18,rule_engine
+501,brzydka,11.3,sam,mało,serial,R17,rule_engine
+502,ładna,1.4,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+503,brzydka,1.4,sam,dużo,trening w domu,R20,rule_engine
+504,ładna,15.8,sam,mało,długi spacer,R9,rule_engine
+505,brzydka,0.5,sam,mało,książka,R21,rule_engine
+507,ładna,13.6,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+508,ładna,1.4,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+509,brzydka,0.9,sam,dużo,trening w domu,R20,rule_engine
+510,ładna,0.6,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+511,brzydka,1.4,sam,dużo,trening w domu,R20,rule_engine
+512,ładna,19.2,sam,mało,długi spacer,R9,rule_engine
+513,ładna,11.9,sam,dużo,wycieczka rowerowa,R8,rule_engine
+514,ładna,0.7,sam,dużo,bieganie,R12,rule_engine
+515,ładna,0.7,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+516,ładna,0.6,sam,dużo,bieganie,R12,rule_engine
+517,ładna,0.8,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+518,brzydka,7.2,sam,mało,serial,R17,rule_engine
+519,ładna,13.0,sam,mało,długi spacer,R9,rule_engine
+520,brzydka,24.0,sam,mało,serial,R17,rule_engine
+521,brzydka,22.0,sam,dużo,siłownia,R16,rule_engine
+523,ładna,0.9,sam,mało,krótki spacer,R13,rule_engine
+524,brzydka,14.2,ze znajomymi,dużo,kręgle,R18,rule_engine
+525,brzydka,6.9,sam,mało,serial,R17,rule_engine
+526,brzydka,23.9,sam,mało,serial,R17,rule_engine
+527,ładna,0.6,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+528,brzydka,15.3,sam,dużo,siłownia,R16,rule_engine
+529,brzydka,1.1,sam,dużo,trening w domu,R20,rule_engine
+531,brzydka,10.9,sam,mało,serial,R17,rule_engine
+533,brzydka,7.8,ze znajomymi,dużo,kręgle,R18,rule_engine
+534,ładna,16.9,sam,dużo,wycieczka rowerowa,R8,rule_engine
+535,brzydka,8.1,ze znajomymi,dużo,kręgle,R18,rule_engine
+536,ładna,0.8,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+537,brzydka,19.1,ze znajomymi,dużo,kręgle,R18,rule_engine
+538,brzydka,1.6,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+539,brzydka,14.6,ze znajomymi,dużo,kręgle,R18,rule_engine
+540,ładna,6.5,ze znajomymi,mało,piknik w parku,R11,rule_engine
+542,ładna,0.7,sam,dużo,bieganie,R12,rule_engine
+543,brzydka,0.8,ze znajomymi,mało,planszówki,R23,rule_engine
+544,brzydka,16.1,sam,mało,serial,R17,rule_engine
+545,ładna,0.8,sam,mało,krótki spacer,R13,rule_engine
+546,ładna,7.4,sam,mało,długi spacer,R9,rule_engine
+549,ładna,19.5,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+550,brzydka,0.5,sam,dużo,trening w domu,R20,rule_engine
+551,ładna,4.9,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+552,brzydka,6.9,ze znajomymi,dużo,kręgle,R18,rule_engine
+554,ładna,1.5,sam,mało,krótki spacer,R13,rule_engine
+555,brzydka,20.8,sam,dużo,siłownia,R16,rule_engine
+556,brzydka,3.1,ze znajomymi,dużo,kręgle,R18,rule_engine
+557,ładna,15.6,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+558,ładna,19.2,sam,mało,długi spacer,R9,rule_engine
+559,brzydka,11.7,sam,mało,serial,R17,rule_engine
+560,brzydka,18.4,sam,mało,serial,R17,rule_engine
+561,brzydka,0.5,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+562,ładna,13.1,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+563,brzydka,10.7,ze znajomymi,mało,kino,R19,rule_engine
+564,brzydka,7.4,sam,mało,serial,R17,rule_engine
+565,ładna,1.0,sam,mało,krótki spacer,R13,rule_engine
+566,ładna,23.2,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+567,ładna,1.9,sam,mało,krótki spacer,R13,rule_engine
+568,brzydka,12.4,sam,dużo,siłownia,R16,rule_engine
+569,brzydka,11.1,sam,dużo,siłownia,R16,rule_engine
+570,brzydka,1.5,ze znajomymi,mało,planszówki,R23,rule_engine
+571,ładna,1.7,sam,mało,krótki spacer,R13,rule_engine
+572,ładna,9.4,sam,mało,długi spacer,R9,rule_engine
+573,brzydka,1.6,sam,dużo,trening w domu,R20,rule_engine
+574,brzydka,17.7,ze znajomymi,dużo,kręgle,R18,rule_engine
+577,brzydka,3.1,ze znajomymi,dużo,kręgle,R18,rule_engine
+578,brzydka,21.1,ze znajomymi,mało,kino,R19,rule_engine
+579,ładna,6.7,sam,mało,długi spacer,R9,rule_engine
+581,ładna,23.1,sam,mało,długi spacer,R9,rule_engine
+582,ładna,18.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+583,ładna,11.9,sam,dużo,wycieczka rowerowa,R8,rule_engine
+584,ładna,21.6,sam,dużo,wycieczka rowerowa,R8,rule_engine
+585,brzydka,1.1,sam,mało,książka,R21,rule_engine
+586,ładna,21.9,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+590,brzydka,14.8,sam,mało,serial,R17,rule_engine
+591,ładna,21.4,sam,mało,długi spacer,R9,rule_engine
+592,brzydka,1.4,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+593,ładna,0.9,sam,mało,krótki spacer,R13,rule_engine
+594,brzydka,0.5,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+595,brzydka,1.6,ze znajomymi,mało,planszówki,R23,rule_engine
+596,brzydka,1.7,ze znajomymi,mało,planszówki,R23,rule_engine
+597,ładna,0.6,sam,mało,krótki spacer,R13,rule_engine
+598,brzydka,1.8,ze znajomymi,mało,planszówki,R23,rule_engine
+599,ładna,8.4,sam,mało,długi spacer,R9,rule_engine
+600,ładna,15.4,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+601,ładna,17.3,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+604,brzydka,1.4,ze znajomymi,mało,planszówki,R23,rule_engine
+605,ładna,14.0,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+606,brzydka,13.0,ze znajomymi,mało,kino,R19,rule_engine
+607,brzydka,12.8,ze znajomymi,mało,kino,R19,rule_engine
+608,brzydka,1.4,sam,mało,książka,R21,rule_engine
+609,brzydka,12.6,sam,dużo,siłownia,R16,rule_engine
+610,brzydka,12.3,ze znajomymi,dużo,kręgle,R18,rule_engine
+613,brzydka,1.4,sam,mało,książka,R21,rule_engine
+614,brzydka,5.4,ze znajomymi,dużo,kręgle,R18,rule_engine
+615,ładna,1.2,sam,mało,krótki spacer,R13,rule_engine
+616,ładna,11.1,sam,dużo,wycieczka rowerowa,R8,rule_engine
+617,ładna,22.0,sam,mało,długi spacer,R9,rule_engine
+618,ładna,20.7,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+619,brzydka,0.5,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+620,brzydka,14.8,sam,mało,serial,R17,rule_engine
+621,ładna,13.6,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+622,ładna,1.8,sam,mało,krótki spacer,R13,rule_engine
+623,brzydka,1.6,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+624,ładna,23.7,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+625,brzydka,1.5,sam,dużo,trening w domu,R20,rule_engine
+626,brzydka,14.0,sam,mało,serial,R17,rule_engine
+627,brzydka,1.2,ze znajomymi,mało,planszówki,R23,rule_engine
+628,brzydka,0.6,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+629,ładna,6.1,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+630,ładna,7.0,ze znajomymi,mało,piknik w parku,R11,rule_engine
+632,ładna,1.3,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+633,ładna,3.2,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+634,ładna,1.6,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+635,ładna,0.8,sam,dużo,bieganie,R12,rule_engine
+636,ładna,19.7,sam,dużo,wycieczka rowerowa,R8,rule_engine
+637,brzydka,5.9,sam,mało,serial,R17,rule_engine
+639,ładna,18.0,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+640,brzydka,0.9,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+641,brzydka,0.7,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+642,ładna,9.7,sam,dużo,wycieczka rowerowa,R8,rule_engine
+643,ładna,11.7,sam,mało,długi spacer,R9,rule_engine
+644,brzydka,19.1,sam,mało,serial,R17,rule_engine
+647,brzydka,0.9,sam,dużo,trening w domu,R20,rule_engine
+648,ładna,20.2,sam,dużo,wycieczka rowerowa,R8,rule_engine
+649,brzydka,1.8,sam,mało,książka,R21,rule_engine
+650,brzydka,1.9,ze znajomymi,mało,planszówki,R23,rule_engine
+651,brzydka,23.4,sam,mało,serial,R17,rule_engine
+652,ładna,1.1,sam,mało,krótki spacer,R13,rule_engine
+653,ładna,15.5,sam,dużo,wycieczka rowerowa,R8,rule_engine
+654,brzydka,1.1,ze znajomymi,mało,planszówki,R23,rule_engine
+655,brzydka,3.6,sam,mało,serial,R17,rule_engine
+656,brzydka,12.4,ze znajomymi,dużo,kręgle,R18,rule_engine
+657,brzydka,23.4,sam,dużo,siłownia,R16,rule_engine
+659,brzydka,22.8,sam,dużo,siłownia,R16,rule_engine
+660,brzydka,1.7,sam,mało,książka,R21,rule_engine
+661,brzydka,7.3,sam,mało,serial,R17,rule_engine
+662,ładna,7.6,ze znajomymi,mało,piknik w parku,R11,rule_engine
+664,brzydka,0.6,sam,dużo,trening w domu,R20,rule_engine
+665,brzydka,1.5,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+666,ładna,20.6,sam,mało,długi spacer,R9,rule_engine
+667,ładna,11.8,sam,mało,długi spacer,R9,rule_engine
+668,ładna,4.5,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+671,ładna,0.8,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+672,ładna,0.5,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+673,ładna,10.2,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+675,ładna,10.7,sam,dużo,wycieczka rowerowa,R8,rule_engine
+676,brzydka,13.7,sam,dużo,siłownia,R16,rule_engine
+677,brzydka,1.0,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+678,brzydka,4.2,ze znajomymi,mało,kino,R19,rule_engine
+679,ładna,2.4,sam,mało,długi spacer,R9,rule_engine
+680,brzydka,8.2,ze znajomymi,mało,kino,R19,rule_engine
+681,ładna,22.5,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+682,ładna,11.8,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+683,brzydka,9.4,sam,dużo,siłownia,R16,rule_engine
+684,ładna,12.0,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+685,ładna,12.6,sam,dużo,wycieczka rowerowa,R8,rule_engine
+687,brzydka,7.8,sam,dużo,siłownia,R16,rule_engine
+688,brzydka,11.3,ze znajomymi,mało,kino,R19,rule_engine
+689,brzydka,1.9,ze znajomymi,mało,planszówki,R23,rule_engine
+690,brzydka,1.7,sam,dużo,trening w domu,R20,rule_engine
+691,ładna,1.7,sam,mało,krótki spacer,R13,rule_engine
+692,brzydka,1.9,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+694,brzydka,1.3,ze znajomymi,mało,planszówki,R23,rule_engine
+695,ładna,0.5,sam,dużo,bieganie,R12,rule_engine
+696,ładna,1.4,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+697,ładna,20.8,sam,dużo,wycieczka rowerowa,R8,rule_engine
+698,ładna,1.8,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+699,brzydka,0.9,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+700,brzydka,1.4,sam,mało,książka,R21,rule_engine
+701,brzydka,22.7,sam,mało,serial,R17,rule_engine
+702,ładna,17.7,sam,dużo,wycieczka rowerowa,R8,rule_engine
+703,brzydka,5.5,ze znajomymi,mało,kino,R19,rule_engine
+704,brzydka,5.9,sam,dużo,siłownia,R16,rule_engine
+705,ładna,1.8,sam,dużo,bieganie,R12,rule_engine
+708,brzydka,0.7,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+709,ładna,0.6,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+710,ładna,6.4,ze znajomymi,mało,piknik w parku,R11,rule_engine
+711,ładna,22.5,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+712,brzydka,8.9,sam,mało,serial,R17,rule_engine
+713,brzydka,20.6,sam,dużo,siłownia,R16,rule_engine
+714,ładna,18.9,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+715,ładna,1.8,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+716,ładna,1.5,sam,mało,krótki spacer,R13,rule_engine
+717,ładna,2.7,ze znajomymi,mało,piknik w parku,R11,rule_engine
+718,brzydka,15.3,sam,dużo,siłownia,R16,rule_engine
+719,brzydka,0.5,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+720,brzydka,0.8,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+721,brzydka,11.3,sam,dużo,siłownia,R16,rule_engine
+722,brzydka,1.7,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+723,brzydka,1.0,sam,dużo,trening w domu,R20,rule_engine
+724,ładna,1.0,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+725,brzydka,1.1,sam,mało,książka,R21,rule_engine
+726,brzydka,7.6,sam,mało,serial,R17,rule_engine
+727,ładna,23.3,sam,dużo,wycieczka rowerowa,R8,rule_engine
+728,brzydka,1.0,sam,mało,książka,R21,rule_engine
+729,ładna,1.1,sam,mało,krótki spacer,R13,rule_engine
+730,brzydka,4.5,sam,mało,serial,R17,rule_engine
+731,ładna,3.3,sam,mało,długi spacer,R9,rule_engine
+732,ładna,3.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+733,ładna,1.3,sam,mało,krótki spacer,R13,rule_engine
+734,ładna,1.7,sam,dużo,bieganie,R12,rule_engine
+735,ładna,14.9,sam,dużo,wycieczka rowerowa,R8,rule_engine
+737,brzydka,12.0,sam,dużo,siłownia,R16,rule_engine
+738,brzydka,1.8,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+739,brzydka,22.5,sam,dużo,siłownia,R16,rule_engine
+740,ładna,0.7,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+741,ładna,6.1,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+742,ładna,1.4,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+743,ładna,1.3,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+744,ładna,4.0,ze znajomymi,mało,piknik w parku,R11,rule_engine
+745,ładna,1.7,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+746,brzydka,10.1,sam,dużo,siłownia,R16,rule_engine
+748,brzydka,0.7,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+749,ładna,1.2,sam,dużo,bieganie,R12,rule_engine
+750,brzydka,13.7,sam,dużo,siłownia,R16,rule_engine
+751,ładna,14.9,sam,mało,długi spacer,R9,rule_engine
+752,ładna,22.1,sam,dużo,wycieczka rowerowa,R8,rule_engine
+753,brzydka,11.4,ze znajomymi,mało,kino,R19,rule_engine
+754,brzydka,0.9,sam,mało,książka,R21,rule_engine
+755,ładna,4.7,sam,mało,długi spacer,R9,rule_engine
+756,ładna,17.9,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+757,brzydka,15.5,ze znajomymi,mało,kino,R19,rule_engine
+758,brzydka,1.7,sam,mało,książka,R21,rule_engine
+759,brzydka,6.7,ze znajomymi,mało,kino,R19,rule_engine
+760,ładna,0.8,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+761,brzydka,1.4,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+762,ładna,21.6,sam,dużo,wycieczka rowerowa,R8,rule_engine
+763,ładna,8.4,sam,mało,długi spacer,R9,rule_engine
+764,brzydka,1.2,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+765,brzydka,2.8,ze znajomymi,dużo,kręgle,R18,rule_engine
+766,brzydka,2.1,ze znajomymi,mało,kino,R19,rule_engine
+767,ładna,1.5,sam,dużo,bieganie,R12,rule_engine
+768,brzydka,0.8,ze znajomymi,mało,planszówki,R23,rule_engine
+769,brzydka,11.5,ze znajomymi,mało,kino,R19,rule_engine
+770,brzydka,1.9,sam,dużo,trening w domu,R20,rule_engine
+772,ładna,5.8,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+773,brzydka,1.8,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+774,ładna,0.8,sam,dużo,bieganie,R12,rule_engine
+775,ładna,1.9,sam,dużo,bieganie,R12,rule_engine
+776,ładna,1.1,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+777,ładna,10.3,sam,dużo,wycieczka rowerowa,R8,rule_engine
+778,brzydka,11.4,sam,mało,serial,R17,rule_engine
+779,brzydka,10.1,ze znajomymi,dużo,kręgle,R18,rule_engine
+781,brzydka,8.3,sam,dużo,siłownia,R16,rule_engine
+782,brzydka,21.0,sam,dużo,siłownia,R16,rule_engine
+784,brzydka,7.1,ze znajomymi,dużo,kręgle,R18,rule_engine
+785,ładna,1.5,sam,mało,krótki spacer,R13,rule_engine
+786,brzydka,1.9,ze znajomymi,mało,planszówki,R23,rule_engine
+788,ładna,16.7,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+789,brzydka,0.8,sam,mało,książka,R21,rule_engine
+790,ładna,0.9,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+791,brzydka,0.5,sam,dużo,trening w domu,R20,rule_engine
+792,brzydka,21.2,ze znajomymi,dużo,kręgle,R18,rule_engine
+793,ładna,17.3,sam,dużo,wycieczka rowerowa,R8,rule_engine
+795,ładna,18.8,sam,dużo,wycieczka rowerowa,R8,rule_engine
+796,ładna,1.4,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+797,ładna,1.5,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+798,ładna,15.1,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+800,brzydka,15.1,ze znajomymi,mało,kino,R19,rule_engine
+801,ładna,21.7,sam,dużo,wycieczka rowerowa,R8,rule_engine
+802,brzydka,1.1,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+803,brzydka,22.5,ze znajomymi,mało,kino,R19,rule_engine
+804,ładna,11.2,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+806,ładna,3.4,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+807,ładna,6.3,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+808,ładna,21.8,sam,dużo,wycieczka rowerowa,R8,rule_engine
+809,ładna,17.2,sam,mało,długi spacer,R9,rule_engine
+810,ładna,20.3,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+811,ładna,9.1,sam,mało,długi spacer,R9,rule_engine
+812,ładna,14.9,sam,dużo,wycieczka rowerowa,R8,rule_engine
+813,brzydka,18.7,sam,dużo,siłownia,R16,rule_engine
+814,ładna,6.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+815,brzydka,1.1,sam,dużo,trening w domu,R20,rule_engine
+816,brzydka,14.8,sam,mało,serial,R17,rule_engine
+817,brzydka,17.9,sam,mało,serial,R17,rule_engine
+818,brzydka,15.8,sam,mało,serial,R17,rule_engine
+820,brzydka,21.2,sam,dużo,siłownia,R16,rule_engine
+821,ładna,1.1,sam,mało,krótki spacer,R13,rule_engine
+822,brzydka,20.2,ze znajomymi,mało,kino,R19,rule_engine
+823,ładna,0.6,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+824,ładna,17.9,sam,dużo,wycieczka rowerowa,R8,rule_engine
+826,ładna,10.2,sam,mało,długi spacer,R9,rule_engine
+828,ładna,1.6,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+829,brzydka,1.6,ze znajomymi,mało,planszówki,R23,rule_engine
+830,brzydka,1.9,sam,dużo,trening w domu,R20,rule_engine
+831,brzydka,22.4,ze znajomymi,mało,kino,R19,rule_engine
+832,brzydka,1.1,ze znajomymi,mało,planszówki,R23,rule_engine
+833,brzydka,0.9,ze znajomymi,mało,planszówki,R23,rule_engine
+834,brzydka,23.0,ze znajomymi,dużo,kręgle,R18,rule_engine
+835,brzydka,3.1,ze znajomymi,mało,kino,R19,rule_engine
+836,ładna,13.7,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+837,brzydka,0.8,sam,dużo,trening w domu,R20,rule_engine
+838,brzydka,7.1,sam,dużo,siłownia,R16,rule_engine
+839,ładna,7.0,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+840,ładna,5.6,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+841,brzydka,15.8,sam,dużo,siłownia,R16,rule_engine
+842,brzydka,22.1,ze znajomymi,mało,kino,R19,rule_engine
+843,ładna,15.9,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+844,brzydka,1.3,sam,mało,książka,R21,rule_engine
+845,brzydka,14.9,sam,dużo,siłownia,R16,rule_engine
+846,ładna,2.2,sam,mało,długi spacer,R9,rule_engine
+847,ładna,0.8,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+848,ładna,1.0,sam,mało,krótki spacer,R13,rule_engine
+850,brzydka,1.0,sam,mało,książka,R21,rule_engine
+851,brzydka,1.9,ze znajomymi,mało,planszówki,R23,rule_engine
+853,brzydka,2.6,ze znajomymi,mało,kino,R19,rule_engine
+854,ładna,18.5,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+855,ładna,0.7,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+856,ładna,16.4,sam,dużo,wycieczka rowerowa,R8,rule_engine
+857,brzydka,14.3,sam,mało,serial,R17,rule_engine
+858,ładna,14.0,sam,mało,długi spacer,R9,rule_engine
+859,brzydka,1.7,sam,mało,książka,R21,rule_engine
+860,ładna,2.5,sam,dużo,wycieczka rowerowa,R8,rule_engine
+862,brzydka,0.6,sam,dużo,trening w domu,R20,rule_engine
+863,ładna,10.8,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+864,brzydka,1.3,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+865,brzydka,1.8,sam,dużo,trening w domu,R20,rule_engine
+866,brzydka,22.8,sam,dużo,siłownia,R16,rule_engine
+867,brzydka,1.3,ze znajomymi,mało,planszówki,R23,rule_engine
+869,brzydka,7.1,sam,dużo,siłownia,R16,rule_engine
+870,ładna,21.5,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+871,ładna,1.5,sam,dużo,bieganie,R12,rule_engine
+872,ładna,6.3,ze znajomymi,mało,piknik w parku,R11,rule_engine
+873,brzydka,21.9,ze znajomymi,mało,kino,R19,rule_engine
+874,ładna,7.0,ze znajomymi,mało,piknik w parku,R11,rule_engine
+875,ładna,11.3,sam,dużo,wycieczka rowerowa,R8,rule_engine
+876,ładna,0.5,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+877,brzydka,12.9,ze znajomymi,mało,kino,R19,rule_engine
+878,brzydka,1.0,sam,dużo,trening w domu,R20,rule_engine
+879,brzydka,6.6,sam,dużo,siłownia,R16,rule_engine
+880,brzydka,17.8,ze znajomymi,mało,kino,R19,rule_engine
+881,ładna,1.7,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+882,ładna,18.1,sam,mało,długi spacer,R9,rule_engine
+883,ładna,20.7,sam,dużo,wycieczka rowerowa,R8,rule_engine
+884,ładna,19.9,sam,dużo,wycieczka rowerowa,R8,rule_engine
+885,brzydka,1.8,sam,mało,książka,R21,rule_engine
+887,brzydka,0.7,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+888,ładna,12.8,sam,mało,długi spacer,R9,rule_engine
+889,brzydka,3.5,sam,dużo,siłownia,R16,rule_engine
+890,ładna,1.2,sam,dużo,bieganie,R12,rule_engine
+891,ładna,12.4,sam,mało,długi spacer,R9,rule_engine
+892,ładna,12.4,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+893,ładna,9.5,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+894,ładna,5.3,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+895,brzydka,1.4,ze znajomymi,mało,planszówki,R23,rule_engine
+896,ładna,7.6,sam,mało,długi spacer,R9,rule_engine
+897,ładna,10.4,sam,mało,długi spacer,R9,rule_engine
+898,ładna,1.7,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+900,brzydka,17.2,sam,dużo,siłownia,R16,rule_engine
+901,brzydka,19.9,sam,dużo,siłownia,R16,rule_engine
+902,brzydka,1.7,sam,dużo,trening w domu,R20,rule_engine
+903,brzydka,16.2,sam,dużo,siłownia,R16,rule_engine
+905,brzydka,7.0,ze znajomymi,mało,kino,R19,rule_engine
+906,ładna,2.2,ze znajomymi,mało,piknik w parku,R11,rule_engine
+907,brzydka,1.6,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+908,ładna,5.7,ze znajomymi,mało,piknik w parku,R11,rule_engine
+911,ładna,0.6,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+912,brzydka,6.0,sam,mało,serial,R17,rule_engine
+913,ładna,1.1,sam,mało,krótki spacer,R13,rule_engine
+914,brzydka,5.8,ze znajomymi,dużo,kręgle,R18,rule_engine
+915,ładna,1.5,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+916,brzydka,0.9,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+917,ładna,18.0,sam,dużo,wycieczka rowerowa,R8,rule_engine
+918,brzydka,21.4,ze znajomymi,mało,kino,R19,rule_engine
+919,brzydka,17.4,ze znajomymi,mało,kino,R19,rule_engine
+920,ładna,16.4,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+921,brzydka,0.6,ze znajomymi,mało,planszówki,R23,rule_engine
+922,brzydka,11.8,sam,mało,serial,R17,rule_engine
+923,brzydka,1.9,sam,mało,książka,R21,rule_engine
+924,ładna,1.7,sam,mało,krótki spacer,R13,rule_engine
+925,brzydka,9.8,ze znajomymi,mało,kino,R19,rule_engine
+926,ładna,0.5,sam,dużo,bieganie,R12,rule_engine
+927,brzydka,4.2,sam,dużo,siłownia,R16,rule_engine
+928,ładna,6.7,sam,mało,długi spacer,R9,rule_engine
+929,brzydka,13.9,sam,dużo,siłownia,R16,rule_engine
+930,brzydka,1.6,sam,mało,książka,R21,rule_engine
+931,ładna,23.8,sam,mało,długi spacer,R9,rule_engine
+932,brzydka,1.2,ze znajomymi,mało,planszówki,R23,rule_engine
+933,brzydka,19.0,sam,dużo,siłownia,R16,rule_engine
+934,brzydka,3.3,ze znajomymi,dużo,kręgle,R18,rule_engine
+937,ładna,21.2,sam,dużo,wycieczka rowerowa,R8,rule_engine
+938,ładna,2.6,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine
+939,brzydka,1.1,sam,mało,książka,R21,rule_engine
+940,brzydka,8.3,ze znajomymi,dużo,kręgle,R18,rule_engine
+941,brzydka,23.1,ze znajomymi,mało,kino,R19,rule_engine
+942,ładna,0.9,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+943,brzydka,1.4,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+944,brzydka,12.2,ze znajomymi,mało,kino,R19,rule_engine
+945,ładna,16.2,sam,dużo,wycieczka rowerowa,R8,rule_engine
+946,brzydka,0.7,sam,mało,książka,R21,rule_engine
+947,ładna,0.8,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+948,brzydka,6.6,ze znajomymi,dużo,kręgle,R18,rule_engine
+949,brzydka,3.4,ze znajomymi,dużo,kręgle,R18,rule_engine
+950,brzydka,0.7,sam,mało,książka,R21,rule_engine
+951,ładna,9.0,sam,mało,długi spacer,R9,rule_engine
+952,ładna,1.3,sam,mało,krótki spacer,R13,rule_engine
+953,ładna,0.9,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+954,ładna,0.6,sam,dużo,bieganie,R12,rule_engine
+956,ładna,1.8,ze znajomymi,mało,kawa na mieście,R15,rule_engine
+957,brzydka,0.9,sam,dużo,trening w domu,R20,rule_engine
+959,ładna,10.8,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+961,ładna,9.2,sam,dużo,wycieczka rowerowa,R8,rule_engine
+962,ładna,2.5,sam,dużo,wycieczka rowerowa,R8,rule_engine
+964,brzydka,15.6,ze znajomymi,mało,kino,R19,rule_engine
+965,brzydka,3.9,sam,dużo,siłownia,R16,rule_engine
+966,brzydka,1.2,sam,dużo,trening w domu,R20,rule_engine
+967,ładna,1.8,sam,mało,krótki spacer,R13,rule_engine
+968,ładna,10.3,sam,mało,długi spacer,R9,rule_engine
+969,brzydka,3.2,sam,mało,serial,R17,rule_engine
+970,brzydka,1.4,ze znajomymi,mało,planszówki,R23,rule_engine
+971,ładna,1.3,sam,dużo,bieganie,R12,rule_engine
+972,brzydka,7.3,ze znajomymi,dużo,kręgle,R18,rule_engine
+973,ładna,17.6,ze znajomymi,dużo,wyjazd za miasto,R7,rule_engine
+974,brzydka,5.5,ze znajomymi,dużo,kręgle,R18,rule_engine
+975,ładna,15.0,sam,mało,długi spacer,R9,rule_engine
+976,ładna,10.0,ze znajomymi,mało,wyjazd za miasto,R7,rule_engine
+977,brzydka,6.5,ze znajomymi,mało,kino,R19,rule_engine
+978,brzydka,1.3,ze znajomymi,dużo,gry na konsoli,R22,rule_engine
+980,ładna,1.9,sam,mało,krótki spacer,R13,rule_engine
+982,ładna,9.1,sam,mało,długi spacer,R9,rule_engine
+983,brzydka,1.7,sam,mało,książka,R21,rule_engine
+984,ładna,5.2,ze znajomymi,mało,piknik w parku,R11,rule_engine
+985,ładna,0.6,ze znajomymi,dużo,gra w koszykówkę,R14,rule_engine
+986,ładna,7.4,sam,mało,długi spacer,R9,rule_engine
+987,brzydka,1.9,ze znajomymi,mało,planszówki,R23,rule_engine
+988,ładna,7.6,sam,dużo,wycieczka rowerowa,R8,rule_engine
+989,brzydka,8.2,ze znajomymi,dużo,kręgle,R18,rule_engine
+990,ładna,12.3,sam,dużo,wycieczka rowerowa,R8,rule_engine
+991,ładna,22.5,sam,mało,długi spacer,R9,rule_engine
+992,ładna,16.4,sam,mało,długi spacer,R9,rule_engine
+993,brzydka,21.3,ze znajomymi,dużo,kręgle,R18,rule_engine
+994,brzydka,4.1,sam,dużo,siłownia,R16,rule_engine
+996,brzydka,5.5,ze znajomymi,mało,kino,R19,rule_engine
+997,brzydka,1.6,ze znajomymi,mało,planszówki,R23,rule_engine
+998,brzydka,1.1,ze znajomymi,mało,planszówki,R23,rule_engine
+999,ładna,6.6,ze znajomymi,dużo,mecz ze znajomymi,R10,rule_engine

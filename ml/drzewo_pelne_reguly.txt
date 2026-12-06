@@ -1,0 +1,49 @@
+|--- pogoda_ładna <= 0.50
+|   |--- energia_mało <= 0.50
+|   |   |--- towarzystwo_ze znajomymi <= 0.50
+|   |   |   |--- wolny_czas <= 2.65
+|   |   |   |   |--- class: trening w domu
+|   |   |   |--- wolny_czas >  2.65
+|   |   |   |   |--- class: siłownia
+|   |   |--- towarzystwo_ze znajomymi >  0.50
+|   |   |   |--- wolny_czas <= 2.35
+|   |   |   |   |--- class: gry na konsoli
+|   |   |   |--- wolny_czas >  2.35
+|   |   |   |   |--- class: kręgle
+|   |--- energia_mało >  0.50
+|   |   |--- towarzystwo_sam <= 0.50
+|   |   |   |--- wolny_czas <= 2.00
+|   |   |   |   |--- class: planszówki
+|   |   |   |--- wolny_czas >  2.00
+|   |   |   |   |--- class: kino
+|   |   |--- towarzystwo_sam >  0.50
+|   |   |   |--- wolny_czas <= 2.55
+|   |   |   |   |--- class: książka
+|   |   |   |--- wolny_czas >  2.55
+|   |   |   |   |--- class: serial
+|--- pogoda_ładna >  0.50
+|   |--- towarzystwo_ze znajomymi <= 0.50
+|   |   |--- energia_dużo <= 0.50
+|   |   |   |--- wolny_czas <= 2.05
+|   |   |   |   |--- class: krótki spacer
+|   |   |   |--- wolny_czas >  2.05
+|   |   |   |   |--- class: długi spacer
+|   |   |--- energia_dużo >  0.50
+|   |   |   |--- wolny_czas <= 2.15
+|   |   |   |   |--- class: bieganie
+|   |   |   |--- wolny_czas >  2.15
+|   |   |   |   |--- class: wycieczka rowerowa
+|   |--- towarzystwo_ze znajomymi >  0.50
+|   |   |--- wolny_czas <= 8.20
+|   |   |   |--- energia_dużo <= 0.50
+|   |   |   |   |--- wolny_czas <= 2.00
+|   |   |   |   |   |--- class: kawa na mieście
+|   |   |   |   |--- wolny_czas >  2.00
+|   |   |   |   |   |--- class: piknik w parku
+|   |   |   |--- energia_dużo >  0.50
+|   |   |   |   |--- wolny_czas <= 2.25
+|   |   |   |   |   |--- class: gra w koszykówkę
+|   |   |   |   |--- wolny_czas >  2.25
+|   |   |   |   |   |--- class: mecz ze znajomymi
+|   |   |--- wolny_czas >  8.20
+|   |   |   |--- class: wyjazd za miasto

@@ -1,0 +1,110 @@
+{
+  "drzewo": {
+    "max_depth": 4,
+    "criterion": "gini",
+    "glebokosc": 4,
+    "liscie": 15,
+    "trafnosc_trening": 0.9516,
+    "trafnosc_cv_trening": 0.9459,
+    "klasy_bez_liscia": [
+      "mecz ze znajomymi",
+      "piknik w parku"
+    ],
+    "progi": {
+      "energia_dużo": [
+        0.5
+      ],
+      "energia_mało": [
+        0.5
+      ],
+      "pogoda_ładna": [
+        0.5
+      ],
+      "towarzystwo_sam": [
+        0.5
+      ],
+      "towarzystwo_ze znajomymi": [
+        0.5
+      ],
+      "wolny_czas": [
+        2.0,
+        2.05,
+        2.15,
+        2.35,
+        2.55,
+        2.65,
+        8.2
+      ]
+    },
+    "najczestsze_pomylki_cv": [
+      {
+        "silnik": "mecz ze znajomymi",
+        "drzewo": "gra w koszykówkę",
+        "ile": 18
+      },
+      {
+        "silnik": "piknik w parku",
+        "drzewo": "kawa na mieście",
+        "ile": 16
+      },
+      {
+        "silnik": "kino",
+        "drzewo": "planszówki",
+        "ile": 2
+      },
+      {
+        "silnik": "wyjazd za miasto",
+        "drzewo": "kawa na mieście",
+        "ile": 2
+      }
+    ]
+  },
+  "drzewo_pelne": {
+    "max_depth": null,
+    "criterion": "gini",
+    "glebokosc": 5,
+    "liscie": 17,
+    "trafnosc_trening": 1.0,
+    "trafnosc_cv_trening": 0.9943,
+    "klasy_bez_liscia": [],
+    "progi": {
+      "energia_dużo": [
+        0.5
+      ],
+      "energia_mało": [
+        0.5
+      ],
+      "pogoda_ładna": [
+        0.5
+      ],
+      "towarzystwo_sam": [
+        0.5
+      ],
+      "towarzystwo_ze znajomymi": [
+        0.5
+      ],
+      "wolny_czas": [
+        2.0,
+        2.05,
+        2.15,
+        2.25,
+        2.35,
+        2.55,
+        2.65,
+        8.2
+      ]
+    },
+    "najczestsze_pomylki_cv": [
+      {
+        "silnik": "kino",
+        "drzewo": "planszówki",
+        "ile": 2
+      },
+      {
+        "silnik": "wyjazd za miasto",
+        "drzewo": "piknik w parku",
+        "ile": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,1337 @@
+{
+  "opis": "wejścia, dla których silnik nie ustalił decyzji (brak reguły)",
+  "liczba": 121,
+  "przyklady": [
+    {
+      "sample_id": 9,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 12,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 28,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 37,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 54,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 58,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 66,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 68,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 72,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 89,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 90,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 94,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 103,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 104,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 138,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 145,
+      "pogoda": "ładna",
+      "wolny_czas": 0.4,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 151,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 178,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 179,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 185,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 189,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 194,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 196,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 198,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 206,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 214,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 221,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 226,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 227,
+      "pogoda": "ładna",
+      "wolny_czas": 0.4,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 242,
+      "pogoda": "ładna",
+      "wolny_czas": 0.4,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 244,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 254,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 255,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 268,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 270,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 299,
+      "pogoda": "ładna",
+      "wolny_czas": 0.4,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 308,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 313,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 314,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 317,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 323,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 329,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 334,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 348,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 351,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 356,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 370,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 384,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 385,
+      "pogoda": "ładna",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 394,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 412,
+      "pogoda": "ładna",
+      "wolny_czas": 0.4,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 417,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 420,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 432,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 456,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 464,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 468,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 480,
+      "pogoda": "ładna",
+      "wolny_czas": 0.4,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 481,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 485,
+      "pogoda": "ładna",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 506,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 522,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 530,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 532,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 541,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 547,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 548,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 553,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 575,
+      "pogoda": "ładna",
+      "wolny_czas": 0.1,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 576,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 580,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 587,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 588,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 589,
+      "pogoda": "ładna",
+      "wolny_czas": 0.1,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 602,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 603,
+      "pogoda": "ładna",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 611,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 612,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 631,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 638,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 645,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 646,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 658,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 663,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 669,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 670,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 674,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 686,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 693,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 706,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 707,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 736,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 747,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 771,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 780,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 783,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 787,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 794,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 799,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 805,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 819,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 825,
+      "pogoda": "ładna",
+      "wolny_czas": 0.1,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 827,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 849,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 852,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 861,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 868,
+      "pogoda": "ładna",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 886,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 899,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 904,
+      "pogoda": "ładna",
+      "wolny_czas": 0.4,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 909,
+      "pogoda": "ładna",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 910,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.0,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 935,
+      "pogoda": "ładna",
+      "wolny_czas": 0.4,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 936,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 955,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 958,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "sam",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 960,
+      "pogoda": "ładna",
+      "wolny_czas": 0.3,
+      "towarzystwo": "sam",
+      "energia": "mało",
+      "slad": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 963,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.2,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "sample_id": 979,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.1,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 981,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.3,
+      "towarzystwo": "ze znajomymi",
+      "energia": "dużo",
+      "slad": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "sample_id": 995,
+      "pogoda": "brzydka",
+      "wolny_czas": 0.4,
+      "towarzystwo": "ze znajomymi",
+      "energia": "mało",
+      "slad": [
+        "R2",
+        "R6"
+      ]
+    }
+  ]
+}
