@@ -95,3 +95,83 @@ w kolumnie `zajecie_czyste` (nie trafia do X). Potem `podzial.py` i `trening.py`
 trafność względem etykiet zaszumionych i zgodność z czystą bazą. Przykładowo (seed 42): drzewo `max_depth=4` ma CV 0,847
 względem etykiet zaszumionych, ale 0,958 zgodności z czystymi; drzewo bez limitu dopasowuje szum (150 liści, CV 0,793 / 0,901).
 Domyślne pliki w `ml/` są wygenerowane **bez szumu**.
+
+---
+
+## Z5: Metryki wielu klas, walidacja krzyżowa i dobór parametrów drzewa
+
+**Autor:** Mateusz Groszewski · Inżynieria wiedzy i maszynowe uczenie, spotkanie 5, zadanie Z5
+
+Dziedzina i dane bez zmian z Z4: „Co zrobić w wolnym czasie?”, `ml/dane.csv` (879 wierszy, 17 klas),
+podział z `ml/podzial.json` (trening 703 / test 176). **Test jest zamknięty do Z6**: `strojenie.py` czyta tylko `test_sample_ids`, żeby go odłożyć.
+
+### Zawartość
+
+| Plik | Co zawiera |
+|---|---|
+| `ml/strojenie.py` | GridSearchCV (21 ustawień) + StratifiedGroupKFold, raport klas i macierz z predykcji out-of-fold, wykres głębokości, ROC, zamrożenie modelu |
+| `ml/wyniki_cv.csv` | każde ustawienie: macro-F1 trening, CV średnia ± odch., liście, rzeczywista głębokość, ranking, wybrany |
+| `ml/raport_klas.csv`, `ml/macierz_pomylek.csv` | precision / recall / F1 / support klas i macierz pomyłek (out-of-fold, wiersze = prawda) |
+| `ml/glebokosc.png` | macro-F1 trening i CV względem `max_depth` (`min_samples_leaf = 1`) |
+| `ml/roc.png` | ROC one-vs-rest dla klasy „piknik w parku” (out-of-fold) |
+| `ml/model.joblib` | zamrożony Pipeline (OneHotEncoder + DecisionTreeClassifier) dopasowany na całym treningu |
+| `ml/model_info.json` | parametry, metryka wyboru i wynik CV, lista klas, opis walidacji i ROC, wersje bibliotek |
+| `ml/szum_10/` | eksperyment kontrolny z 10% szumu etykiet treningu (bez zamrażania modelu) |
+
+### Jak uruchomić Z5 (z katalogu głównego repozytorium)
+
+```
+pip install -r requirements.txt
+python ml/strojenie.py                 # główne wyniki
+python ml/strojenie.py --szum 0.10     # opcjonalnie: eksperyment kontrolny → ml/szum_10/
+```
+
+Deterministyczne (`random_state = 42`); wyniki policzone na scikit-learn 1.9.1.
+
+### Walidacja
+
+- `StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)` tylko na treningu (703 wiersze, 441 grup);
+  grupa = identyczna kombinacja wejść, więc duplikaty nie trafiają do różnych foldów.
+- Kodowanie w Pipeline → dopasowane osobno w każdym foldzie.
+- Metryka wyboru ustalona przed strojeniem: **macro-F1** (`scoring="f1_macro"`).
+- Siatka: `max_depth ∈ {2, 3, 4, 5, 6, 8, None}` × `min_samples_leaf ∈ {1, 5, 10}`.
+- Remis (różnica ≤ 0,001) → prostsze drzewo: mniej liści, mniejsza głębokość, niższy limit, większe `min_samples_leaf`.
+
+| max_depth | min_samples_leaf | macro-F1 trening | macro-F1 CV |
+|---|---|---|---|
+| 2 | 1 | 0,113 | 0,113 ± 0,002 |
+| 3 | 1 | 0,347 | 0,345 ± 0,004 |
+| 4 | 1 | 0,860 | 0,855 ± 0,009 |
+| 5–bez limitu | 1 / 5 / 10 | 1,000 | 0,993 ± 0,013 |
+
+### Wybrany model i uzasadnienie
+
+**`max_depth = 5`, `min_samples_leaf = 10`** (głębokość 5, 17 liści), macro-F1 CV **0,993 ± 0,013**.
+
+- 12 ustawień (`max_depth ≥ 5`) buduje to samo drzewo i remisuje; zgodnie z regułą remisu wybrano najprostszy opis
+  (najniższy limit głębokości, największe `min_samples_leaf`).
+- Głębokość 5 to minimum: przy 4 klasy „mecz ze znajomymi” i „piknik w parku” nie mają liścia (CV 0,855).
+- Jawne limity nic nie kosztują na czystych danych, a przy 10% szumie to samo ustawienie wygrywa
+  (CV 0,888 wobec 0,853 dla drzewa bez limitów, które ma 120 liści i trening 0,950), więc chronią przed przeuczeniem.
+
+Lista klas (kolejność `model.classes_`): bieganie, długi spacer, gra w koszykówkę, gry na konsoli, kawa na mieście, kino,
+krótki spacer, kręgle, książka, mecz ze znajomymi, piknik w parku, planszówki, serial, siłownia, trening w domu,
+wycieczka rowerowa, wyjazd za miasto.
+
+### Raport klas (out-of-fold)
+
+macro-F1 **0,993**, balanced accuracy **0,995**, accuracy 0,994. Najsłabsza klasa: piknik w parku (F1 0,941, precision 0,889).
+Jedyne pomyłki: wyjazd za miasto → piknik w parku ×2 (wejście 8,5 h, tuż nad progiem 8 h z R7) i kino → planszówki ×2
+(2,1 h, tuż nad progiem 2 h z R3/R4). Gdy taka grupa jest w walidacji, w treningu foldu brakuje przykładów blisko progu,
+więc drzewo stawia próg w środku luki.
+
+ROC (OvR) dla „piknik w parku”: support 16, CV out-of-fold na treningu, **AUC = 0,999**
+(jeden schodek, bo czyste liście dają tylko prawdopodobieństwa 0/1).
+
+### Ograniczenia
+
+- Etykiety pochodzą z silnika: wynik mierzy zgodność z regułami, nie jakość porad.
+- Dane są bez szumu i deterministyczne, więc na czystych danych nie widać przeuczenia (stąd eksperyment z szumem).
+- Wynik na teście nie jest podany celowo (Z6).
+
+**Bezpieczeństwo:** `model.joblib` wczytuj tylko z własnego repozytorium (pickle może wykonać kod przy wczytaniu).

@@ -1,0 +1,18 @@
+klasa,precision,recall,f1,support
+kawa na mieście,0.7632,0.8529,0.8056,34
+mecz ze znajomymi,0.9375,0.7143,0.8108,21
+bieganie,0.8529,0.7838,0.8169,37
+piknik w parku,0.8125,0.8667,0.8387,15
+kino,0.8913,0.8367,0.8632,49
+planszówki,0.8409,0.9024,0.8706,41
+kręgle,0.8636,0.8837,0.8736,43
+wycieczka rowerowa,0.8704,0.8868,0.8785,53
+wyjazd za miasto,0.9245,0.8596,0.8909,57
+książka,0.9,0.9,0.9,40
+gra w koszykówkę,0.8947,0.9189,0.9067,37
+serial,0.875,0.9545,0.913,44
+trening w domu,0.9024,0.925,0.9136,40
+siłownia,0.9677,0.9091,0.9375,66
+długi spacer,0.9636,0.9298,0.9464,57
+gry na konsoli,0.9048,1.0,0.95,38
+krótki spacer,0.9688,1.0,0.9841,31

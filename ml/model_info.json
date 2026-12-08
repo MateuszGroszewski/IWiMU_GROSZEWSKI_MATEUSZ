@@ -1,0 +1,71 @@
+{
+  "data": "2026-12-08",
+  "model": "Pipeline(OneHotEncoder(handle_unknown='ignore') + DecisionTreeClassifier)",
+  "parametry": {
+    "max_depth": 5,
+    "min_samples_leaf": 10,
+    "criterion": "gini",
+    "random_state": 42
+  },
+  "glebokosc": 5,
+  "liscie": 17,
+  "cechy_X": [
+    "pogoda",
+    "wolny_czas",
+    "towarzystwo",
+    "energia"
+  ],
+  "etykieta": "zajecie",
+  "klasy": [
+    "bieganie",
+    "długi spacer",
+    "gra w koszykówkę",
+    "gry na konsoli",
+    "kawa na mieście",
+    "kino",
+    "krótki spacer",
+    "kręgle",
+    "książka",
+    "mecz ze znajomymi",
+    "piknik w parku",
+    "planszówki",
+    "serial",
+    "siłownia",
+    "trening w domu",
+    "wycieczka rowerowa",
+    "wyjazd za miasto"
+  ],
+  "metryka_wyboru": "f1_macro",
+  "wynik_cv": {
+    "srednia": 0.9933,
+    "odch_std": 0.0133
+  },
+  "regula_wyboru": "najwyższe średnie macro-F1 w CV; remis (różnica ≤ 0.001) → mniej liści, potem mniejsza głębokość, mniejszy limit max_depth i większe min_samples_leaf",
+  "walidacja": {
+    "schemat": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)",
+    "grupa": "identyczna kombinacja wejść: pogoda, wolny_czas, towarzystwo, energia",
+    "zbior": "tylko trening",
+    "n_trening": 703,
+    "n_grup_trening": 441,
+    "liczba_ustawien": 21
+  },
+  "out_of_fold": {
+    "macro_f1": 0.9928,
+    "balanced_accuracy": 0.9954,
+    "accuracy": 0.9943
+  },
+  "roc": {
+    "klasa_dodatnia": "piknik w parku",
+    "strategia": "one-vs-rest",
+    "support": 16,
+    "zbior": "CV out-of-fold na treningu",
+    "auc": 0.9985
+  },
+  "szum_etykiet_treningu": 0.0,
+  "test": "nieużywany (176 wierszy z ml/podzial.json → test_sample_ids), ocena dopiero w Z6",
+  "wersje": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  }
+}

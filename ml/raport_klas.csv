@@ -1,0 +1,18 @@
+klasa,precision,recall,f1,support
+piknik w parku,0.8889,1.0,0.9412,16
+planszówki,0.9545,1.0,0.9767,42
+kino,1.0,0.9583,0.9787,48
+wyjazd za miasto,1.0,0.9636,0.9815,55
+gry na konsoli,1.0,1.0,1.0,42
+kawa na mieście,1.0,1.0,1.0,36
+gra w koszykówkę,1.0,1.0,1.0,36
+bieganie,1.0,1.0,1.0,31
+kręgle,1.0,1.0,1.0,44
+krótki spacer,1.0,1.0,1.0,32
+mecz ze znajomymi,1.0,1.0,1.0,18
+książka,1.0,1.0,1.0,40
+serial,1.0,1.0,1.0,48
+siłownia,1.0,1.0,1.0,62
+trening w domu,1.0,1.0,1.0,41
+długi spacer,1.0,1.0,1.0,55
+wycieczka rowerowa,1.0,1.0,1.0,57

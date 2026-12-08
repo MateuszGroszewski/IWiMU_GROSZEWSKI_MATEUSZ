@@ -1,0 +1,18 @@
+prawda \ predykcja,bieganie,długi spacer,gra w koszykówkę,gry na konsoli,kawa na mieście,kino,krótki spacer,kręgle,książka,mecz ze znajomymi,piknik w parku,planszówki,serial,siłownia,trening w domu,wycieczka rowerowa,wyjazd za miasto
+bieganie,29,0,0,0,0,0,0,0,0,0,0,1,1,1,1,2,2
+długi spacer,0,53,0,0,0,1,0,0,0,0,0,1,1,0,0,1,0
+gra w koszykówkę,0,0,34,0,0,0,0,0,1,0,1,0,0,0,0,0,1
+gry na konsoli,0,0,0,38,0,0,0,0,0,0,0,0,0,0,0,0,0
+kawa na mieście,0,0,1,0,29,0,0,2,0,0,0,0,0,0,0,2,0
+kino,1,1,0,0,0,41,0,0,0,0,0,2,2,0,0,1,1
+krótki spacer,0,0,0,0,0,0,31,0,0,0,0,0,0,0,0,0,0
+kręgle,0,1,0,1,0,1,0,38,0,1,0,0,1,0,0,0,0
+książka,0,0,0,0,1,1,0,0,36,0,0,2,0,0,0,0,0
+mecz ze znajomymi,0,0,2,0,1,1,0,1,0,15,0,0,1,0,0,0,0
+piknik w parku,0,0,0,0,0,0,0,1,0,0,13,1,0,0,0,0,0
+planszówki,0,0,0,1,2,0,0,0,1,0,0,37,0,0,0,0,0
+serial,0,0,0,0,0,0,0,0,1,0,0,0,42,0,0,1,0
+siłownia,0,0,1,1,1,0,0,1,1,0,0,0,0,60,1,0,0
+trening w domu,0,0,0,1,1,0,0,1,0,0,0,0,0,0,37,0,0
+wycieczka rowerowa,4,0,0,0,1,1,0,0,0,0,0,0,0,0,0,47,0
+wyjazd za miasto,0,0,0,0,2,0,1,0,0,0,2,0,0,1,2,0,49
